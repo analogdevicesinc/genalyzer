@@ -109,11 +109,14 @@ jobs:
           name: EXE-Installer
           path: C:\genalyzer-setup.exe
 
-      - name: Download artifact installer
-        uses: actions/download-artifact@v4
-        with:
-          name: EXE-Installer
-          path: win_build
+      # Stage the installer directly instead of round-tripping it through the
+      # artifact service: downloading an artifact in the job that just uploaded
+      # it intermittently fails with "Artifact not found".
+      - name: Stage installer for release
+        shell: powershell
+        run: |
+          New-Item -ItemType Directory -Force -Path win_build | Out-Null
+          Copy-Item C:\genalyzer-setup.exe win_build\
 
       - name: Post development build to GH releases page
         uses: "marvinpinto/action-automatic-releases@latest"
