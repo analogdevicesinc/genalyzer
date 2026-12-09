@@ -11,7 +11,10 @@ New-Item -ItemType Directory -Force -Path $FftwDir | Out-Null
 
 if (-not (Test-Path (Join-Path $FftwDir "libfftw3-3.lib"))) {
     Invoke-WebRequest "https://fftw.org/pub/fftw/fftw-3.3.5-dll64.zip" -OutFile $ZipPath
-    Expand-Archive -Force $ZipPath -DestinationPath $FftwDir
+    # Use the system bsdtar: Expand-Archive intermittently fails on CI runners
+    # (MethodCountCouldNotFindBest for ZipFile.ExtractToDirectory).
+    & (Join-Path $env:SystemRoot "System32\tar.exe") -xf $ZipPath -C $FftwDir
+    if ($LASTEXITCODE -ne 0) { throw "failed to extract $ZipPath" }
     Remove-Item $ZipPath
 
     $LibExe = Get-Command lib.exe -ErrorAction SilentlyContinue

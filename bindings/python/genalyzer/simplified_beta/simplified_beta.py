@@ -435,7 +435,7 @@ _gn_get_fa_results.argtypes = [
 
 def config_free(
     c: GNConfig,
-) -> int:
+) -> None:
     _gn_config_free(byref(c._struct))
 
 

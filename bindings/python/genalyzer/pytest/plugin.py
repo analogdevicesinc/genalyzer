@@ -292,7 +292,7 @@ class TemplatePlugin:
             if extension:
                 suffix = "." + extension
             else:
-                suffix = path.suffix
+                suffix = path.suffix if path else ""
             fname = m.hexdigest() + suffix
             self._assets.append((fname, content))
             return "assets/" + fname
