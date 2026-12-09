@@ -1,4 +1,4 @@
-# MCP Server
+# MCP Server (ADI DataX™)
 
 Genalyzer provides a [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server that exposes spectral and code-density analysis tools to AI assistants and other MCP clients. Tools cover all five genalyzer analysis domains — Fourier, histogram, DNL, INL, and time-domain waveform — plus generators and a quantizer for end-to-end simulate-and-verify workflows.
 
