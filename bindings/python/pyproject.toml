@@ -122,7 +122,7 @@ quote-style = "double"
 python-version = "3.9"
 
 [tool.ty.rules]
-unresolved-import = "ignore"  # third-party deps not always installed
+import-not-found = "ignore"  # third-party deps not always installed
 
 [[tool.ty.overrides]]
 include = ["genalyzer/simplified_beta/**", "genalyzer/helpers/**", "genalyzer/pytest/**", "genalyzer/cli/**"]
@@ -130,8 +130,8 @@ include = ["genalyzer/simplified_beta/**", "genalyzer/helpers/**", "genalyzer/py
 invalid-assignment = "ignore"
 invalid-argument-type = "ignore"
 invalid-parameter-default = "ignore"
-invalid-return-type = "ignore"
+invalid-explicit-return = "ignore"
 not-iterable = "ignore"
 unresolved-reference = "ignore"
-unresolved-attribute = "ignore"
+missing-attribute = "ignore"
 unsupported-operator = "ignore"
