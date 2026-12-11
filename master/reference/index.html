@@ -8,7 +8,7 @@
 
     <title>C API Reference &#8212; Genalyzer v0.1.6 documentation</title>
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" />
-    <link rel="stylesheet" type="text/css" href="../_static/app.min.css?v=fb8972a4" />
+    <link rel="stylesheet" type="text/css" href="../_static/app.min.css?v=ee5f9556" />
     <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinxcontrib_d2.css" />
@@ -19,7 +19,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script async="async" src="../_static/app.umd.js?v=8c78863f"></script>
+    <script async="async" src="../_static/app.umd.js?v=caf7608a"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <link rel="icon" href="../_static/genalyzer_favicon.png"/>
     <link rel="index" title="Index" href="../genindex/" />
@@ -333,7 +333,7 @@ Content on this topic
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../csharp/">C# Bindings</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../pytest/">Pytest Integration</a></li>
-<li class="toctree-l1"><input class="toctree-collapse" type="checkbox" name="toctree-collapse-2" id="toctree-collapse-2"/><div class="collapse"><a class="reference internal" href="../mcp/">MCP Server</a><label for="toctree-collapse-2"><div class="icon"></div></label></div><ul>
+<li class="toctree-l1"><input class="toctree-collapse" type="checkbox" name="toctree-collapse-2" id="toctree-collapse-2"/><div class="collapse"><a class="reference internal" href="../mcp/">MCP Server (ADI DataX™)</a><label for="toctree-collapse-2"><div class="icon"></div></label></div><ul>
 <li class="toctree-l2"><a class="reference internal" href="../mcp/workflows/">Workflows</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../mcp/reference/">API Reference</a></li>
 </ul>
@@ -467,13 +467,13 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnAnalysisTypeDNL</span></span></span><br /></dt>
-<dd><p>DNL (differential nonlinearity) </p>
+<dd><p>DNL (differential nonlinearity). </p>
 </dd></dl>
 
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnAnalysisTypeFourier</span></span></span><br /></dt>
-<dd><p>Fourier (FFT) </p>
+<dd><p>Fourier (FFT). </p>
 </dd></dl>
 
 <dl class="cpp enumerator">
@@ -485,7 +485,7 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnAnalysisTypeINL</span></span></span><br /></dt>
-<dd><p>INL (integral nonlinearity) </p>
+<dd><p>INL (integral nonlinearity). </p>
 </dd></dl>
 
 <dl class="cpp enumerator">
@@ -529,7 +529,7 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnDnlSignalTone</span></span></span><br /></dt>
-<dd><p>Tone (Sinusoid) </p>
+<dd><p>Tone (Sinusoid). </p>
 </dd></dl>
 
 </dd></dl>
@@ -542,7 +542,7 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnFACompTagDC</span></span></span><br /></dt>
-<dd><p>DC component (always Bin 0) </p>
+<dd><p>DC component (always Bin 0). </p>
 </dd></dl>
 
 <dl class="cpp enumerator">
@@ -590,7 +590,7 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnFACompTagNoise</span></span></span><br /></dt>
-<dd><p>Noise component (e.g. WorstOther) </p>
+<dd><p>Noise component (e.g. WorstOther). </p>
 </dd></dl>
 
 </dd></dl>
@@ -603,7 +603,7 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnFASsbDefault</span></span></span><br /></dt>
-<dd><p>Default SSB (applies to auto-generated components) </p>
+<dd><p>Default SSB (applies to auto-generated components). </p>
 </dd></dl>
 
 <dl class="cpp enumerator">
@@ -666,13 +666,13 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnFreqAxisTypeDcLeft</span></span></span><br /></dt>
-<dd><p>DC on left, e.g. [0, fs) (complex FFT only) </p>
+<dd><p>DC on left, e.g. [0, fs) (complex FFT only). </p>
 </dd></dl>
 
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnFreqAxisTypeReal</span></span></span><br /></dt>
-<dd><p>Real axis, e.g. [0, fs/2] (real FFT only) </p>
+<dd><p>Real axis, e.g. [0, fs/2] (real FFT only). </p>
 </dd></dl>
 
 </dd></dl>
@@ -741,13 +741,13 @@ Content on this topic
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnWindowHann</span></span></span><br /></dt>
-<dd><p>Hann (“Hanning”) </p>
+<dd><p>Hann (“Hanning”). </p>
 </dd></dl>
 
 <dl class="cpp enumerator">
 <dt class="sig sig-object cpp">
 <span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GnWindowNoWindow</span></span></span><br /></dt>
-<dd><p>No window (Rectangular) </p>
+<dd><p>No window (Rectangular). </p>
 </dd></dl>
 
 </dd></dl>
@@ -945,7 +945,7 @@ Some functions in this library return strings by filling character buffers (arra
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv45gn_dbPd6size_tPKd6size_t">
 <span id="_CPPv35gn_dbPd6size_tPKd6size_t"></span><span id="_CPPv25gn_dbPd6size_tPKd6size_t"></span><span id="gn_db__doubleP.s.doubleCP.s"></span><span class="target" id="group__ArrayOperations_1ga358307641cfafacbe55576088b0b54ec"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">gn_db</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">out</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">out_size</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">in</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">in_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv45gn_dbPd6size_tPKd6size_t" title="Link to this definition"></a><br /></dt>
-<dd><p>Convert interleaved complex values to decibels (10*log10(re^2 + im^2)) </p>
+<dd><p>Convert interleaved complex values to decibels (10*log10(re^2 + im^2)). </p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -964,7 +964,7 @@ Some functions in this library return strings by filling character buffers (arra
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv47gn_db10Pd6size_tPKd6size_t">
 <span id="_CPPv37gn_db10Pd6size_tPKd6size_t"></span><span id="_CPPv27gn_db10Pd6size_tPKd6size_t"></span><span id="gn_db10__doubleP.s.doubleCP.s"></span><span class="target" id="group__ArrayOperations_1ga65f146b70e321c1aeb772cb3d3a34ab1"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">gn_db10</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">out</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">out_size</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">in</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">in_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv47gn_db10Pd6size_tPKd6size_t" title="Link to this definition"></a><br /></dt>
-<dd><p>Convert real values to decibels using 10*log10(x) </p>
+<dd><p>Convert real values to decibels using 10*log10(x). </p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -983,7 +983,7 @@ Some functions in this library return strings by filling character buffers (arra
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv47gn_db20Pd6size_tPKd6size_t">
 <span id="_CPPv37gn_db20Pd6size_tPKd6size_t"></span><span id="_CPPv27gn_db20Pd6size_tPKd6size_t"></span><span id="gn_db20__doubleP.s.doubleCP.s"></span><span class="target" id="group__ArrayOperations_1ga6e074e68bbfbf04f9dbbf101160c5e2c"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">gn_db20</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">out</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">out_size</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">in</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">in_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv47gn_db20Pd6size_tPKd6size_t" title="Link to this definition"></a><br /></dt>
-<dd><p>Convert real values to decibels using 20*log10(x) </p>
+<dd><p>Convert real values to decibels using 20*log10(x). </p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
