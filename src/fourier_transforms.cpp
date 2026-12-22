@@ -583,7 +583,7 @@ void exec_fftw(real_t *data, size_t navg, size_t nfft) {
 			plan = fftw_plan_guru64_split_dft(rank, &dims, howmany_rank,
 					&howmany_dims,
 					data, data + 1, data, data + 1,
-					FFTW_ESTIMATE);
+					FFTW_ESTIMATE | FFTW_UNALIGNED);
 			if (nullptr == plan) {
 				throw runtime_error("FFTW Plan is NULL");
 			}
@@ -617,7 +617,7 @@ void exec_rfftw(real_t *data, size_t navg, size_t nfft) {
 			fftw_iodim64 howmany_dims{ navg_, out_stride * 2, out_stride };
 			plan = fftw_plan_guru64_dft_r2c(rank, &dims, howmany_rank,
 					&howmany_dims, data, out_data,
-					FFTW_ESTIMATE);
+					FFTW_ESTIMATE | FFTW_UNALIGNED);
 			if (nullptr == plan) {
 				throw runtime_error("FFTW Plan is NULL");
 			}
